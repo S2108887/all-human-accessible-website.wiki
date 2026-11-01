@@ -8,3 +8,11 @@ De volgende drie pagina's zijn gecontroleerd met de lighthouse accessibility-tes
 * [https://s2108887.github.io/all-human-accessible-website/sierlint1.html Sierlint 1]
 
 De score was steeds 100%, maar er moeten nog handmatige tests uitgevoerd worden.
+
+== Keyboard-test ==
+De besturing met toetsenbord werkt voldoende. Alle interactieve elementen zijn te bereiken en ze
+hebben een focus-opmaak.
+
+== Screen-reader-test ==
+
+== Interactieve elementen, headings en landmarks ==
