@@ -15,8 +15,10 @@ hebben een focus-opmaak.
 == Screen-reader-test ==
 Het gebruik van een schermlezer gaat niet overal slecht. Er zijn wel de volgende problemen.
 
+=== Radioknoppen op Verkennen-pagina ===
 Op de verkennen-pagina kan je kiezen tussen de lijstweergave en een kaartweergave. De schermlezer leest het onhandig voor. De schermlezer leest eerst de tekst van het label voor de eerste radioknop. Vervolgens leest die opnieuw het label voor van de eerste radioknop en zegt die "radioknop". Daarna leest de schermlezer het label van de tweede radioknop. Wat daarna wordt voorgelezen is echter opnieuw het label van de eerste radioknop gevolgd door de tekst "radioknop". Ik kan pas bij de tweede radioknop komen door de toets "r" te gebruiken (naar volgende radioknop). Omdat de radioknoppen niet in een lijst staan, leest de schermlezer echter niet voor om hoeveel radioknoppen het gaat. Mochten er later in de pagina nog meer radioknoppen zitten, dan kan je hierdoor per ongeluk het huidige form-element verlaten. Gelukkig zegt de schermlezer dan wel "formulier verlaten", maar het blijft onhandig.
 
+=== Voorleesteksten van foto's op Sierlint 1 ===
 Op [https://s2108887.github.io/all-human-accessible-website/sierlint1.html de pagina Sierlint 1] is nog niet besloten wat de voorleesteksten moeten zijn van de plantenfoto's. De tekst is steeds "TODO". Ik denk dat ik de voorleestekst voorlopig ga verwijderen. 
 
 == Interactieve elementen, headings en landmarks ==
