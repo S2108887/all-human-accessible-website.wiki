@@ -1,2 +1,10 @@
 = WCAG-audit =
 Deze WCAG-audit is uitgevoerd op 2026-11-01.
+
+== Lighthouse-accessibility-test ==
+De volgende drie pagina's zijn gecontroleerd met de lighthouse accessibility-test.
+* [https://s2108887.github.io/all-human-accessible-website/index.html Home]
+* [https://s2108887.github.io/all-human-accessible-website/verkennen.html Verkennen]
+* [https://s2108887.github.io/all-human-accessible-website/sierlint1.html Sierlint 1]
+
+De score was steeds 100%, maar er moeten nog handmatige tests uitgevoerd worden.
