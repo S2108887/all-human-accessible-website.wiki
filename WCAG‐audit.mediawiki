@@ -1,0 +1,2 @@
+= WCAG-audit =
+Deze WCAG-audit is uitgevoerd op 2026-11-01.
