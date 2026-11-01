@@ -14,5 +14,8 @@ De besturing met toetsenbord werkt voldoende. Alle interactieve elementen zijn t
 hebben een focus-opmaak.
 
 == Screen-reader-test ==
+Het gebruik van een schermlezer gaat niet overal slecht. Er zijn wel de volgende problemen.
+
+Op de verkennen-pagina kan je kiezen tussen de lijstweergave en een kaartweergave. De schermlezer leest het onhandig voor. De schermlezer leest eerst de naam de tekst van het label voor van de input. Vervolgens leest die het label voor van de geselecteerde radioknop. Je kan het label van de volgende radioknop ook laten uitspreken, maar  
 
 == Interactieve elementen, headings en landmarks ==
