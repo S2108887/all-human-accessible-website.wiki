@@ -22,8 +22,10 @@ Op de verkennen-pagina kan je kiezen tussen de lijstweergave en een kaartweergav
 Op [https://s2108887.github.io/all-human-accessible-website/sierlint1.html de pagina Sierlint 1] is nog niet besloten wat de voorleesteksten moeten zijn van de plantenfoto's. De tekst is steeds "TODO". Ik denk dat ik de voorleestekst voorlopig ga verwijderen. 
 
 == Interactieve elementen, headings en landmarks ==
+=== headings en landmarks ===
 De headings en landmarks zijn in orde.
 
+=== Interactieve elementen ===
 Het gaat meestal wel goed met de interactieve elementen. Op de verkennen-pagina zou de link
 naar Sierlint 1 echter verbeterd moeten worden. Er zit weinig ruimte tussen de linktekst en diens
 outline en in de brede weergave verdwijnt de linkerkant van de outline.
